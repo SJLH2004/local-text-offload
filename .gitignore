@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# 运行产物
+result.txt
+lt-result.txt
+*.out.txt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
