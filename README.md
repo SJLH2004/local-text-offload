@@ -1,6 +1,7 @@
 # local-text-offload
 
 [![CI](https://github.com/SJLH2004/local-text-offload/actions/workflows/ci.yml/badge.svg)](https://github.com/SJLH2004/local-text-offload/actions/workflows/ci.yml)
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
 ![Node](https://img.shields.io/badge/node-18%2B-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
