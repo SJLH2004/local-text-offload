@@ -10,6 +10,12 @@
 *Offload mechanical, batch text work to a local model — zero marginal cost,
 nothing leaves the machine.*
 
+### English overview
+
+A zero-dependency Node CLI that sends batch text work — uniform rewriting, field extraction,
+summaries, tagging, translation — to a local Ollama model. Chunk by blank lines, write output
+to a file, guard against thinking-mode token burn-out, and verify quality with a checklist.
+
 ---
 
 ## 为什么
